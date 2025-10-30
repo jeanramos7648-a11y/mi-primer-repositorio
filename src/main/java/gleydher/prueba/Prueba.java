@@ -1,11 +1,17 @@
 
 package gleydher.prueba;
 
+import javax.swing.JOptionPane;
+
 public class Prueba {
-    
+    //comentario cualquiera
  public static void main (String [] args) {
 // definición de cada una de las variables
-int a = 20, b = 10, c = 0, d = 20, e = 40;
+int a = Integer.parseInt(JOptionPane.showInputDialog("ingrese el valor de a por favor"));
+int b = Integer.parseInt(JOptionPane.showInputDialog("ingrese el valor de b por favor"));
+int c = Integer.parseInt(JOptionPane.showInputDialog("ingrese el valor de c por favor"));
+     var d = Integer.parseInt(JOptionPane.showInputDialog("ingrese el valor de d por favor"));
+int e = Integer.parseInt(JOptionPane.showInputDialog("ingrese el valor de e por favor"));
     boolean condition = true;
 System.out.println("Valor de a inicial = "+ a);
 
@@ -33,5 +39,8 @@ System.out.println("Valor de c postdecremento(e--) = " + c);
 System.out.println("Valor de !condition =" + !condition);
 
     }
+    
+}
+
     
 }
